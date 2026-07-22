@@ -12,7 +12,7 @@ ID below (Rn / An) refers to that spec.
 ## What's here
 
 ```
-PriorityGauge/
+.                           # repo root — everything below sits here, no wrapper dir
 ├── project.yml              # XcodeGen project (app + widget + tests)
 ├── Shared/                  # compiled into BOTH the app and the widget
 │   ├── Config.swift         # App Group id + storage key
@@ -53,8 +53,7 @@ On a Mac with Xcode 15+:
 
 ```sh
 brew install xcodegen          # one-time
-cd PriorityGauge
-xcodegen generate
+xcodegen generate              # run from the repo root
 open PriorityGauge.xcodeproj
 ```
 
